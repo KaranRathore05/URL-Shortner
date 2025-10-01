@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Bitlinks – URL Shortener
 
-## Getting Started
+A fast and secure URL shortener built with Next.js, Node.js, and MongoDB. Easily shorten, share, and track links with analytics, custom aliases, and real-time click tracking.
 
-First, run the development server:
+Features
 
-```bash
+Shorten long URLs to clean, shareable links
+
+Custom short URLs
+
+Click tracking and analytics
+
+Modern Next.js frontend with Geist fonts
+
+Responsive design with sticky footer
+
+Backend powered by Node.js/Express and MongoDB
+
+Multiplatform deployment ready (Vercel, Netlify)
+
+Tech Stack
+
+Frontend: Next.js, React, Tailwind CSS (optional)
+
+Backend: Node.js, Express, Next.js API Routes
+
+Database: MongoDB (Atlas or local)
+
+Fonts: Google Fonts – Geist & Geist Mono
+
+Getting Started
+1. Clone the repository
+git clone https://github.com/KaranRathore05/URL-Shortner.git
+cd bitlinks-url-shortener
+
+2. Install dependencies
+npm install
+
+3. Set up environment variables
+
+Create a .env.local file in the root:
+
+MONGO_URI=your_mongodb_connection_string
+NEXT_PUBLIC_API_KEY=your_api_key_if_any
+
+
+You can also refer to .env.example for required variables.
+
+4. Run locally
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Visit http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+5. Build for production
+npm run build
+npm start
 
-## Learn More
+Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Recommended: Vercel (official Next.js hosting)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Add your .env variables in Vercel dashboard under Environment Variables.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Vercel handles Next.js build automatically.
 
-## Deploy on Vercel
+Folder Structure
+/app
+  layout.js       # Root layout with Navbar & Footer
+/components
+  Navbar.js
+  Footer.js
+/pages
+  api/shorten.js  # API route for shortening URLs
+  index.js        # Homepage
+/lib
+  mongodb.js      # MongoDB connection
+.env.example      # Example environment variables
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Fork the repository
+
+Create a feature branch: git checkout -b feature-name
+
+Commit changes: git commit -m "Add feature"
+
+Push branch: git push origin feature-name
+
+Open a pull request
